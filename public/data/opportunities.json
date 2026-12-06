@@ -1,5 +1,21 @@
 [
   {
+    "id": "scan-c0b24105c9d0",
+    "type": "GRANT",
+    "title": "MBZUAI Scholarship 2027",
+    "summary": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) in Abu Dhabi offers AI-focused master’s and PhD programmes. The official admissions page gives the Fall 2027 dates: the final deadline is 15 December 2026 at 5 p.m. UAE time, and decisions arrive by 31 March 2027.",
+    "location": "UAE",
+    "countries": [],
+    "organization": "Mohamed bin Zayed University of Artificial Intelligence",
+    "url": "https://insurab.com/fully-funded-scholarships-for-international-students-2027",
+    "deadline": "2026-12-15",
+    "deadlineEvidence": "The final deadline is 15 December 2026 at 5 p.m. UAE time, and decisions arrive by 31 March 2027.",
+    "eligibility": "An earlier official page said that most graduate programmes give full-time admitted students a full scholarship with tuition, housing, health insurance and a monthly stipend. Still, MBZUAI says Fall 2027 cost figures are being finalised. For that reason, MSc funding for 2027 is not confirmed on the official page. PhD applicants are in a stronger position.",
+    "skills": [],
+    "firstSeen": "2026-12-06",
+    "lastSeen": "2026-12-06"
+  },
+  {
     "id": "scan-0733f43a71bf",
     "type": "GRANT",
     "title": "NYC Founder Fellowship 2027 (Chloe Capital)",
@@ -30,6 +46,22 @@
     "skills": [],
     "firstSeen": "2026-11-29",
     "lastSeen": "2026-12-03"
+  },
+  {
+    "id": "scan-6755227670db",
+    "type": "GRANT",
+    "title": "Impact AI Fellowship 2027",
+    "summary": "The Impact AI Fellowship 2027 is a ten-week programme designed for professionals and researchers to investigate the real-world societal and environmental impacts of artificial intelligence applications.",
+    "location": "Hybrid",
+    "countries": [],
+    "organization": "Alexander von Humboldt Institute for Internet and Society (HIIG)",
+    "url": "https://riseafricascholars.org/scholarship/impact-ai-fellowship-2027",
+    "deadline": "2027-01-15",
+    "deadlineEvidence": "Application Deadline15 January 2027",
+    "eligibility": "1 Open to professionals and researchers interested in understanding the real-world effects of artificial intelligence on society and the environment.",
+    "skills": [],
+    "firstSeen": "2026-12-06",
+    "lastSeen": "2026-12-06"
   },
   {
     "id": "scan-6585aef7bed6",
