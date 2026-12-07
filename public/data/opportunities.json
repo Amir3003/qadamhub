@@ -48,6 +48,22 @@
     "lastSeen": "2026-12-03"
   },
   {
+    "id": "scan-9e2a128eed69",
+    "type": "GRANT",
+    "title": "KAIST International Scholarship 2027",
+    "summary": "The KAIST International Scholarship 2027 gives every admitted international undergraduate full tuition for four years plus a monthly living stipend and health insurance at South Korea's top science and technology university.",
+    "location": "",
+    "countries": [],
+    "organization": "KAIST",
+    "url": "https://www.ushirezone.com/opportunity/kaist-international-scholarship-2027",
+    "deadline": "2027-01-14",
+    "deadlineEvidence": "Applications close on Jan 14, 2027.",
+    "eligibility": "check source",
+    "skills": [],
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
+  },
+  {
     "id": "scan-6755227670db",
     "type": "GRANT",
     "title": "Impact AI Fellowship 2027",
@@ -78,6 +94,22 @@
     "skills": [],
     "firstSeen": "2026-10-22",
     "lastSeen": "2026-10-30"
+  },
+  {
+    "id": "scan-027b361d641a",
+    "type": "HACKATHON",
+    "title": "3rd RECERQA AI Agent Tournament",
+    "summary": "The third AI agent development tournament run by Recerqa in Japan and listed on CraftStadium. It is open only to university undergraduates and graduate students (master's and PhD), with places given first come, first served.",
+    "location": "Tokyo, Osaka · Hybrid",
+    "countries": [],
+    "organization": "Recerca (hosted on Hack123)",
+    "url": "https://hack123.henryht.sh/en/h/recerqa-ai-agent-tournament-2027",
+    "deadline": "2027-02-12",
+    "deadlineEvidence": "Registration closes on Fri, Feb 12, 2027.",
+    "eligibility": "Students — University undergraduates and graduate students (master's and PhD) only; first come, first served",
+    "skills": [],
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-07"
   },
   {
     "id": "scan-58d8044cbef8",
