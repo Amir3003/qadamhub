@@ -128,6 +128,22 @@
     "lastSeen": "2026-11-01"
   },
   {
+    "id": "scan-07ceaacd280d",
+    "type": "GRANT",
+    "title": "ACM SIGHPC Computational and Data Science Fellowships",
+    "summary": "$20,000 per year, adjusted for the country where you study. Master's students receive support for up to 2 years.",
+    "location": "Worldwide",
+    "countries": [],
+    "organization": "ACM SIGHPC",
+    "url": "https://www.educations.com/articles-and-advice/master-studies/us-masters-scholarships",
+    "deadline": "2027-04-30",
+    "deadlineEvidence": "Nominations open Monday, March 15th, 2027, and close Friday, April 30th, 2027.",
+    "eligibility": "Women and students from racial or ethnic groups underrepresented in computing, pursuing a graduate degree in computational or data science at a school anywhere in the world.",
+    "skills": [],
+    "firstSeen": "2026-12-08",
+    "lastSeen": "2026-12-08"
+  },
+  {
     "id": "scan-db009b8e8878",
     "type": "GRANT",
     "title": "Technovation Girls",
