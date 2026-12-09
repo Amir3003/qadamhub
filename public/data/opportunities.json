@@ -48,6 +48,22 @@
     "lastSeen": "2026-12-03"
   },
   {
+    "id": "scan-689c0f1c0d5b",
+    "type": "HACKATHON",
+    "title": "YAI Singapore: Youth AI Hackathon 2026–27",
+    "summary": "Participants can compete individually or in teams of up to four, choosing one of four challenge tracks: AI Art, AI Robotics & Smart Devices, AI for Good, or AI Agents.",
+    "location": "Singapore",
+    "countries": [],
+    "organization": "Youth and Children Education Society (Singapore), YCESS",
+    "url": "https://studentcompetitions.com/competitions/yai-singapore-youth-ai-hackathon-2026-27-ages-7-24",
+    "deadline": "2027-01-09",
+    "deadlineEvidence": "Project submission deadline: 9 January 2027, 23:59 SGT",
+    "eligibility": "check source",
+    "skills": [],
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-09"
+  },
+  {
     "id": "scan-9e2a128eed69",
     "type": "GRANT",
     "title": "KAIST International Scholarship 2027",
@@ -68,7 +84,7 @@
     "type": "GRANT",
     "title": "Impact AI Fellowship 2027",
     "summary": "The Impact AI Fellowship 2027 is a ten-week programme designed for professionals and researchers to investigate the real-world societal and environmental impacts of artificial intelligence applications.",
-    "location": "Hybrid",
+    "location": "Germany",
     "countries": [],
     "organization": "Alexander von Humboldt Institute for Internet and Society (HIIG)",
     "url": "https://riseafricascholars.org/scholarship/impact-ai-fellowship-2027",
@@ -77,7 +93,23 @@
     "eligibility": "1 Open to professionals and researchers interested in understanding the real-world effects of artificial intelligence on society and the environment.",
     "skills": [],
     "firstSeen": "2026-12-06",
-    "lastSeen": "2026-12-06"
+    "lastSeen": "2026-12-09"
+  },
+  {
+    "id": "scan-96ab39a57d33",
+    "type": "GRANT",
+    "title": "VentureWell E-Team, Spring 2027",
+    "summary": "$5,000 non-dilutive in the first stage and a further $20,000 in the second, up to $25,000.",
+    "location": "",
+    "countries": [],
+    "organization": "VentureWell",
+    "url": "https://os.titleman.ai/lists/students",
+    "deadline": "2027-01-25",
+    "deadlineEvidence": "25 Jan 202725 Jan 2027; applications open 9 Nov 2026 (dates subject to change, says the page)",
+    "eligibility": "Teams of two or more students with a faculty advisor, enrolled at a U.S. institution.",
+    "skills": [],
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-09"
   },
   {
     "id": "scan-6585aef7bed6",
