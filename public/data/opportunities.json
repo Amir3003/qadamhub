@@ -56,12 +56,28 @@
     "countries": [],
     "organization": "Youth and Children Education Society (Singapore), YCESS",
     "url": "https://studentcompetitions.com/competitions/yai-singapore-youth-ai-hackathon-2026-27-ages-7-24",
-    "deadline": "2027-01-09",
-    "deadlineEvidence": "Project submission deadline: 9 January 2027, 23:59 SGT",
+    "deadline": "2027-01-02",
+    "deadlineEvidence": "Registration deadline: 2 January 2027, 23:59 SGT (UTC+8)",
     "eligibility": "check source",
     "skills": [],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-12"
+  },
+  {
+    "id": "scan-3508bd97c5ee",
+    "type": "GRANT",
+    "title": "Iterative SF Fellowship",
+    "summary": "Iterative invests $50,000 (about ₹47.5 lakh) via an uncapped SAFE with a 20% discount in builders spending four weeks in San Francisco in March 2027. Apply by 11 Jan 2027.",
+    "location": "San Francisco, California",
+    "countries": [],
+    "organization": "Iterative",
+    "url": "https://www.startupgrantsindia.com/iterative-sf-fellowship",
+    "deadline": "2027-01-11",
+    "deadlineEvidence": "Apply by 11 Jan 2027.",
+    "eligibility": "The page says the fellowship is for builders worldwide, with a focus on Southeast Asia, who are committed to building a company full-time. It backs people rather than ideas: you do not need a startup idea, but you need to show why Iterative should bet on you.",
+    "skills": [],
+    "firstSeen": "2026-12-12",
+    "lastSeen": "2026-12-12"
   },
   {
     "id": "scan-9e2a128eed69",
