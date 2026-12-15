@@ -16,22 +16,6 @@
     "lastSeen": "2026-12-06"
   },
   {
-    "id": "scan-6a03e5f28465",
-    "type": "GRANT",
-    "title": "MBZUAI Scholarship 2027: Fully Funded AI Master’s & PhD",
-    "summary": "The MBZUAI scholarship 2027 is a fully funded scholarship at Mohamed bin Zayed University of Artificial Intelligence in Abu Dhabi, UAE. It is open to international students who apply for AI-related Master’s and PhD programs. The MBZUAI scholarship covers 100% of your tuition, a monthly stipend, health insurance, and UAE visa sponsorship.",
-    "location": "United Arab Emirates (Abu Dhabi)",
-    "countries": [],
-    "organization": "Mohamed bin Zayed University of Artificial Intelligence",
-    "url": "https://scholarpositions.com/mbzuai-scholarship-2027",
-    "deadline": "2026-12-15",
-    "deadlineEvidence": "Final deadline 15 December 2026",
-    "eligibility": "You need a Bachelor’s degree in a STEM field from an accredited university. A CGPA of about 3.2 on a 4.0 scale is the usual minimum.",
-    "skills": [],
-    "firstSeen": "2026-12-13",
-    "lastSeen": "2026-12-13"
-  },
-  {
     "id": "scan-0733f43a71bf",
     "type": "GRANT",
     "title": "NYC Founder Fellowship 2027 (Chloe Capital)",
@@ -116,32 +100,32 @@
     "type": "GRANT",
     "title": "Impact AI Fellowship 2027",
     "summary": "Impact AI Fellowship 2027: a fully funded fellowship for international students.",
-    "location": "",
+    "location": "Hybrid",
     "countries": [],
     "organization": "Alexander von Humboldt Institute for Internet and Society (HIIG)",
     "url": "https://riseafricascholars.org/scholarship/impact-ai-fellowship-2027",
     "deadline": "2027-01-15",
     "deadlineEvidence": "Deadline 15 January 2027.",
-    "eligibility": "1 Open to professionals and researchers interested in understanding the real-world effects of artificial intelligence on society and the environment.",
+    "eligibility": "Open to professionals and researchers interested in understanding the real-world effects of artificial intelligence on society and the environment.",
     "skills": [],
     "firstSeen": "2026-12-06",
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-15"
   },
   {
     "id": "scan-96ab39a57d33",
     "type": "GRANT",
     "title": "VentureWell E-Team, Spring 2027",
     "summary": "$5,000 non-dilutive in the first stage and a further $20,000 in the second, up to $25,000.",
-    "location": "",
+    "location": "U.S. institution",
     "countries": [],
     "organization": "VentureWell",
     "url": "https://os.titleman.ai/lists/students",
     "deadline": "2027-01-25",
-    "deadlineEvidence": "25 Jan 202725 Jan 2027; applications open 9 Nov 2026 (dates subject to change, says the page)",
-    "eligibility": "Teams of two or more students with a faculty advisor, enrolled at a U.S. institution.",
+    "deadlineEvidence": "25 Jan 2027; applications open 9 Nov 2026 (dates subject to change, says the page)",
+    "eligibility": "Teams of two or more students with a faculty advisor, enrolled at a U.S. institution",
     "skills": [],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-15"
   },
   {
     "id": "scan-6585aef7bed6",
