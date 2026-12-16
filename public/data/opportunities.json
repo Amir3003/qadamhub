@@ -1,21 +1,5 @@
 [
   {
-    "id": "scan-c0b24105c9d0",
-    "type": "GRANT",
-    "title": "MBZUAI Scholarship 2027",
-    "summary": "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) in Abu Dhabi offers AI-focused master’s and PhD programmes. The official admissions page gives the Fall 2027 dates: the final deadline is 15 December 2026 at 5 p.m. UAE time, and decisions arrive by 31 March 2027.",
-    "location": "UAE",
-    "countries": [],
-    "organization": "Mohamed bin Zayed University of Artificial Intelligence",
-    "url": "https://insurab.com/fully-funded-scholarships-for-international-students-2027",
-    "deadline": "2026-12-15",
-    "deadlineEvidence": "The final deadline is 15 December 2026 at 5 p.m. UAE time, and decisions arrive by 31 March 2027.",
-    "eligibility": "An earlier official page said that most graduate programmes give full-time admitted students a full scholarship with tuition, housing, health insurance and a monthly stipend. Still, MBZUAI says Fall 2027 cost figures are being finalised. For that reason, MSc funding for 2027 is not confirmed on the official page. PhD applicants are in a stronger position.",
-    "skills": [],
-    "firstSeen": "2026-12-06",
-    "lastSeen": "2026-12-06"
-  },
-  {
     "id": "scan-0733f43a71bf",
     "type": "GRANT",
     "title": "NYC Founder Fellowship 2027 (Chloe Capital)",
@@ -50,18 +34,18 @@
   {
     "id": "scan-689c0f1c0d5b",
     "type": "HACKATHON",
-    "title": "YAI Singapore: Youth AI Hackathon 2026–27",
+    "title": "YAI Singapore: Youth AI Hackathon 2026–27 (ages 7–24)",
     "summary": "Participants can compete individually or in teams of up to four, choosing one of four challenge tracks: AI Art, AI Robotics & Smart Devices, AI for Good, or AI Agents.",
     "location": "Singapore",
     "countries": [],
-    "organization": "Youth and Children Education Society (Singapore), YCESS",
+    "organization": "YCESS (Youth and Children Education Society (Singapore))",
     "url": "https://studentcompetitions.com/competitions/yai-singapore-youth-ai-hackathon-2026-27-ages-7-24",
     "deadline": "2027-01-02",
-    "deadlineEvidence": "Registration deadline: 2 January 2027, 23:59 SGT (UTC+8)",
+    "deadlineEvidence": "Closes 2 Jan 2027",
     "eligibility": "check source",
     "skills": [],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-12"
+    "lastSeen": "2026-12-16"
   },
   {
     "id": "scan-3508bd97c5ee",
