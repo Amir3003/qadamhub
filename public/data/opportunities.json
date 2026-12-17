@@ -1,21 +1,5 @@
 [
   {
-    "id": "scan-0733f43a71bf",
-    "type": "GRANT",
-    "title": "NYC Founder Fellowship 2027 (Chloe Capital)",
-    "summary": "A three-month accelerator for tech founders from underrepresented and historically marginalized backgrounds who are actively raising a Seed – Series A round. Fifteen companies from New York City will be selected for the 2027 cohort.",
-    "location": "New York City",
-    "countries": [],
-    "organization": "Chloe Capital (in partnership with New York City Economic Development Corporation)",
-    "url": "https://grantedai.com/grants/nyc-founder-fellowship-2027-chloe-capital-chloe-capital-in-partnership-with-new-yo-9f135d72",
-    "deadline": "2026-12-16",
-    "deadlineEvidence": "Applications for NYC Founder Fellowship 2027 (Chloe Capital) are due December 16, 2026.",
-    "eligibility": "NYC-based tech founders from underrepresented backgrounds building innovative technology solutions across Energy, Workforce, and Health",
-    "skills": [],
-    "firstSeen": "2026-11-25",
-    "lastSeen": "2026-11-25"
-  },
-  {
     "id": "scan-b1fdd5f22f00",
     "type": "HACKATHON",
     "title": "YAI Singapore Youth AI Hackathon 2027",
@@ -32,20 +16,36 @@
     "lastSeen": "2026-12-03"
   },
   {
+    "id": "scan-8f9eaa1e2d94",
+    "type": "GRANT",
+    "title": "OpenAI Foundation Fellowship",
+    "summary": "Applications opened on December 3, 2026 and close on January 6, 2027 at 11:59 p.m. Pacific time.",
+    "location": "",
+    "countries": [],
+    "organization": "OpenAI Foundation",
+    "url": "https://web3futurepro.com/fully-funded-ai-tech-scholarships-fellowships",
+    "deadline": "2027-01-06",
+    "deadlineEvidence": "Applications opened on December 3, 2026 and close on January 6, 2027 at 11:59 p.m. Pacific time.",
+    "eligibility": "The requirements are practical: at least two years of relevant technical experience, hands-on work building with AI and software, and a project you built or improved with AI to describe in the application.",
+    "skills": [],
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-17"
+  },
+  {
     "id": "scan-689c0f1c0d5b",
     "type": "HACKATHON",
-    "title": "YAI Singapore: Youth AI Hackathon 2026–27 (ages 7–24)",
+    "title": "YAI Singapore: Youth AI Hackathon 2026–27",
     "summary": "Participants can compete individually or in teams of up to four, choosing one of four challenge tracks: AI Art, AI Robotics & Smart Devices, AI for Good, or AI Agents.",
     "location": "Singapore",
     "countries": [],
-    "organization": "YCESS (Youth and Children Education Society (Singapore))",
+    "organization": "Youth and Children Education Society (Singapore), YCESS",
     "url": "https://studentcompetitions.com/competitions/yai-singapore-youth-ai-hackathon-2026-27-ages-7-24",
-    "deadline": "2027-01-02",
-    "deadlineEvidence": "Closes 2 Jan 2027",
+    "deadline": "2027-01-09",
+    "deadlineEvidence": "Project submission deadline: 9 January 2027, 23:59 SGT",
     "eligibility": "check source",
     "skills": [],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-16"
+    "lastSeen": "2026-12-17"
   },
   {
     "id": "scan-3508bd97c5ee",
