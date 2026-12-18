@@ -16,22 +16,6 @@
     "lastSeen": "2026-12-03"
   },
   {
-    "id": "scan-8f9eaa1e2d94",
-    "type": "GRANT",
-    "title": "OpenAI Foundation Fellowship",
-    "summary": "Applications opened on December 3, 2026 and close on January 6, 2027 at 11:59 p.m. Pacific time.",
-    "location": "",
-    "countries": [],
-    "organization": "OpenAI Foundation",
-    "url": "https://web3futurepro.com/fully-funded-ai-tech-scholarships-fellowships",
-    "deadline": "2027-01-06",
-    "deadlineEvidence": "Applications opened on December 3, 2026 and close on January 6, 2027 at 11:59 p.m. Pacific time.",
-    "eligibility": "The requirements are practical: at least two years of relevant technical experience, hands-on work building with AI and software, and a project you built or improved with AI to describe in the application.",
-    "skills": [],
-    "firstSeen": "2026-12-17",
-    "lastSeen": "2026-12-17"
-  },
-  {
     "id": "scan-689c0f1c0d5b",
     "type": "HACKATHON",
     "title": "YAI Singapore: Youth AI Hackathon 2026–27",
@@ -40,12 +24,28 @@
     "countries": [],
     "organization": "Youth and Children Education Society (Singapore), YCESS",
     "url": "https://studentcompetitions.com/competitions/yai-singapore-youth-ai-hackathon-2026-27-ages-7-24",
-    "deadline": "2027-01-09",
-    "deadlineEvidence": "Project submission deadline: 9 January 2027, 23:59 SGT",
+    "deadline": "2027-01-02",
+    "deadlineEvidence": "Registration deadline: 2 January 2027, 23:59 SGT (UTC+8)",
     "eligibility": "check source",
     "skills": [],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-17"
+    "lastSeen": "2026-12-18"
+  },
+  {
+    "id": "scan-8f9eaa1e2d94",
+    "type": "GRANT",
+    "title": "KAUST Fellowship",
+    "summary": "Applications opened on December 3, 2026 and close on January 6, 2027 at 11:59 p.m. Pacific time.",
+    "location": "Thuwal, Saudi Arabia",
+    "countries": [],
+    "organization": "KAUST",
+    "url": "https://web3futurepro.com/fully-funded-ai-tech-scholarships-fellowships",
+    "deadline": "2027-01-03",
+    "deadlineEvidence": "Fall 2027 admission is open to MS, MS/PhD and PhD applicants, with a deadline of January 3, 2027",
+    "eligibility": "check source",
+    "skills": [],
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-18"
   },
   {
     "id": "scan-3508bd97c5ee",
