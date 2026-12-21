@@ -39,6 +39,22 @@
     "lastSeen": "2026-12-03"
   },
   {
+    "id": "scan-689c0f1c0d5b",
+    "type": "HACKATHON",
+    "title": "YAI Singapore: Youth AI Hackathon 2026–27",
+    "summary": "Participants can compete individually or in teams of up to four, choosing one of four challenge tracks: AI Art, AI Robotics & Smart Devices, AI for Good, or AI Agents.",
+    "location": "Singapore",
+    "countries": [],
+    "organization": "Youth and Children Education Society (Singapore)",
+    "url": "https://studentcompetitions.com/competitions/yai-singapore-youth-ai-hackathon-2026-27-ages-7-24",
+    "deadline": "2027-01-02",
+    "deadlineEvidence": "Registration deadline: 2 January 2027, 23:59 SGT (UTC+8)",
+    "eligibility": "check source",
+    "skills": [],
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-21"
+  },
+  {
     "id": "scan-8f9eaa1e2d94",
     "type": "GRANT",
     "title": "KAUST Fellowship",
@@ -53,22 +69,6 @@
     "skills": [],
     "firstSeen": "2026-12-17",
     "lastSeen": "2026-12-18"
-  },
-  {
-    "id": "scan-689c0f1c0d5b",
-    "type": "HACKATHON",
-    "title": "YAI Singapore: Youth AI Hackathon 2026–27",
-    "summary": "Participants can compete individually or in teams of up to four, choosing one of four challenge tracks: AI Art, AI Robotics & Smart Devices, AI for Good, or AI Agents.",
-    "location": "Singapore",
-    "countries": [],
-    "organization": "Youth and Children Education Society (Singapore), YCESS",
-    "url": "https://studentcompetitions.com/competitions/yai-singapore-youth-ai-hackathon-2026-27-ages-7-24",
-    "deadline": "2027-01-09",
-    "deadlineEvidence": "Project submission deadline: 9 January 2027, 23:59 SGT",
-    "eligibility": "check source",
-    "skills": [],
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-20"
   },
   {
     "id": "scan-3508bd97c5ee",
