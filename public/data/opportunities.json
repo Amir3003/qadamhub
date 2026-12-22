@@ -39,22 +39,6 @@
     "lastSeen": "2026-12-03"
   },
   {
-    "id": "scan-689c0f1c0d5b",
-    "type": "HACKATHON",
-    "title": "YAI Singapore: Youth AI Hackathon 2026–27",
-    "summary": "Participants can compete individually or in teams of up to four, choosing one of four challenge tracks: AI Art, AI Robotics & Smart Devices, AI for Good, or AI Agents.",
-    "location": "Singapore",
-    "countries": [],
-    "organization": "Youth and Children Education Society (Singapore)",
-    "url": "https://studentcompetitions.com/competitions/yai-singapore-youth-ai-hackathon-2026-27-ages-7-24",
-    "deadline": "2027-01-02",
-    "deadlineEvidence": "Registration deadline: 2 January 2027, 23:59 SGT (UTC+8)",
-    "eligibility": "check source",
-    "skills": [],
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-21"
-  },
-  {
     "id": "scan-8f9eaa1e2d94",
     "type": "GRANT",
     "title": "KAUST Fellowship",
@@ -69,6 +53,38 @@
     "skills": [],
     "firstSeen": "2026-12-17",
     "lastSeen": "2026-12-18"
+  },
+  {
+    "id": "scan-689c0f1c0d5b",
+    "type": "HACKATHON",
+    "title": "YAI Singapore: Youth AI Hackathon 2026–27",
+    "summary": "Participants can compete individually or in teams of up to four, choosing one of four challenge tracks: AI Art, AI Robotics & Smart Devices, AI for Good, or AI Agents.",
+    "location": "Singapore",
+    "countries": [],
+    "organization": "Youth and Children Education Society (Singapore), YCESS",
+    "url": "https://studentcompetitions.com/competitions/yai-singapore-youth-ai-hackathon-2026-27-ages-7-24",
+    "deadline": "2027-01-09",
+    "deadlineEvidence": "Project submission deadline: 9 January 2027, 23:59 SGT",
+    "eligibility": "check source",
+    "skills": [],
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-22"
+  },
+  {
+    "id": "scan-2679be4a1c78",
+    "type": "HACKATHON",
+    "title": "YAI Singapore Youth AI Hackathon 2026–2027",
+    "summary": "The YAI Singapore Youth AI Hackathon 2026–2027 is an international artificial intelligence competition for students aged 7–24. Participants can develop innovative AI projects, compete for prizes worth SGD 35,550 and strengthen their creativity, critical thinking and digital skills.",
+    "location": "Online / Hybrid",
+    "countries": [],
+    "organization": "Youth and Children Education Society (YCESS)",
+    "url": "https://www.edutu.org/opportunity/af7896d5-3b72-47cb-97a4-0da4d4e65ed6",
+    "deadline": "2027-01-09",
+    "deadlineEvidence": "Project Submission Deadline 9 January 2027, 23:59 SGT",
+    "eligibility": "Applicants must have been born between 1 January 2002 and 31 December 2020. Students from all countries and nationalities may apply, subject to applicable legal and payment restrictions.",
+    "skills": [],
+    "firstSeen": "2026-12-22",
+    "lastSeen": "2026-12-22"
   },
   {
     "id": "scan-3508bd97c5ee",
