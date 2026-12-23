@@ -1,28 +1,5 @@
 [
   {
-    "id": "scan-0dfb99a3c9e5",
-    "type": "HACKATHON",
-    "title": "GENISYS 2027 – Agentic AI Hackathon at MNIT Jaipur",
-    "summary": "",
-    "location": "VLTC, MNIT Jaipur",
-    "countries": [],
-    "organization": "Entrepreneurship Cell, Malaviya National Institute of Technology (MNIT) Jaipur",
-    "url": "https://parthskills.com/blog/upcoming-hackathons-in-jaipur-2026",
-    "deadline": "2026-12-22",
-    "deadlineEvidence": "The organiser-controlled Unstop listing confirms the registration deadline of 22 December 2026, at 11:59 PM IST.",
-    "eligibility": "Students, developers, researchers and innovators across India, subject to organiser rules",
-    "skills": [
-      "AI",
-      "agentic AI",
-      "multi-agent systems",
-      "Cybersecurity",
-      "FinTech",
-      "industrial AI"
-    ],
-    "firstSeen": "2026-12-19",
-    "lastSeen": "2026-12-19"
-  },
-  {
     "id": "scan-b1fdd5f22f00",
     "type": "HACKATHON",
     "title": "YAI Singapore Youth AI Hackathon 2027",
@@ -61,14 +38,14 @@
     "summary": "Participants can compete individually or in teams of up to four, choosing one of four challenge tracks: AI Art, AI Robotics & Smart Devices, AI for Good, or AI Agents.",
     "location": "Singapore",
     "countries": [],
-    "organization": "Youth and Children Education Society (Singapore), YCESS",
+    "organization": "Youth and Children Education Society (Singapore)",
     "url": "https://studentcompetitions.com/competitions/yai-singapore-youth-ai-hackathon-2026-27-ages-7-24",
     "deadline": "2027-01-09",
     "deadlineEvidence": "Project submission deadline: 9 January 2027, 23:59 SGT",
-    "eligibility": "check source",
+    "eligibility": "Participants under 21 require parental or guardian confirmation.",
     "skills": [],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-22"
+    "lastSeen": "2026-12-23"
   },
   {
     "id": "scan-2679be4a1c78",
@@ -84,7 +61,7 @@
     "eligibility": "Applicants must have been born between 1 January 2002 and 31 December 2020. Students from all countries and nationalities may apply, subject to applicable legal and payment restrictions.",
     "skills": [],
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-22"
+    "lastSeen": "2026-12-23"
   },
   {
     "id": "scan-3508bd97c5ee",
@@ -97,10 +74,10 @@
     "url": "https://www.startupgrantsindia.com/iterative-sf-fellowship",
     "deadline": "2027-01-11",
     "deadlineEvidence": "Apply by 11 Jan 2027.",
-    "eligibility": "builders worldwide, with a focus on Southeast Asia, who are committed to building a company full-time",
+    "eligibility": "The page says the fellowship is for builders worldwide, with a focus on Southeast Asia, who are committed to building a company full-time.",
     "skills": [],
     "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-20"
+    "lastSeen": "2026-12-23"
   },
   {
     "id": "scan-9e2a128eed69",
