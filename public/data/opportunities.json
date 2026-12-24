@@ -32,6 +32,22 @@
     "lastSeen": "2026-12-18"
   },
   {
+    "id": "scan-c0b24105c9d0",
+    "type": "GRANT",
+    "title": "KAUST Fellowship 2027",
+    "summary": "King Abdullah University of Science and Technology (KAUST) gives every admitted graduate student the KAUST Fellowship. According to KAUST, it includes full tuition support, a living allowance of $20,000 to $30,000 a year, housing, medical and dental cover, and relocation support.",
+    "location": "Saudi Arabia",
+    "countries": [],
+    "organization": "King Abdullah University of Science and Technology",
+    "url": "https://insurab.com/fully-funded-scholarships-for-international-students-2027",
+    "deadline": "2027-01-03",
+    "deadlineEvidence": "The Fall 2027 round for MS, MS/PhD and PhD applicants closes on 3 January 2027",
+    "eligibility": "check source",
+    "skills": [],
+    "firstSeen": "2026-12-24",
+    "lastSeen": "2026-12-24"
+  },
+  {
     "id": "scan-689c0f1c0d5b",
     "type": "HACKATHON",
     "title": "YAI Singapore: Youth AI Hackathon 2026–27",
@@ -73,11 +89,11 @@
     "organization": "Iterative",
     "url": "https://www.startupgrantsindia.com/iterative-sf-fellowship",
     "deadline": "2027-01-11",
-    "deadlineEvidence": "Apply by 11 Jan 2027.",
-    "eligibility": "The page says the fellowship is for builders worldwide, with a focus on Southeast Asia, who are committed to building a company full-time.",
+    "deadlineEvidence": "Application deadline is 11 January 2027.",
+    "eligibility": "Builders worldwide, with a focus on Southeast Asia, who are committed to building a company full-time. It backs people rather than ideas: you do not need a startup idea, but you need to show why Iterative should bet on you.",
     "skills": [],
     "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-23"
+    "lastSeen": "2026-12-24"
   },
   {
     "id": "scan-9e2a128eed69",
