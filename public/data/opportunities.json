@@ -54,14 +54,14 @@
     "summary": "Participants can compete individually or in teams of up to four, choosing one of four challenge tracks: AI Art, AI Robotics & Smart Devices, AI for Good, or AI Agents.",
     "location": "in person in Singapore",
     "countries": [],
-    "organization": "Youth and Children Education Society (Singapore), YCESS",
+    "organization": "Youth and Children Education Society (Singapore) (YCESS)",
     "url": "https://studentcompetitions.com/competitions/yai-singapore-youth-ai-hackathon-2026-27-ages-7-24",
     "deadline": "2027-01-09",
     "deadlineEvidence": "Project submission deadline: 9 January 2027, 23:59 SGT",
-    "eligibility": "Participants under 21 require parental or guardian confirmation.",
+    "eligibility": "check source",
     "skills": [],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-27"
+    "lastSeen": "2026-12-28"
   },
   {
     "id": "scan-2679be4a1c78",
@@ -82,7 +82,7 @@
   {
     "id": "scan-3508bd97c5ee",
     "type": "GRANT",
-    "title": "Iterative SF Fellowship",
+    "title": "Iterative SF Fellowship (March 2027)",
     "summary": "Iterative invests $50,000 (about ₹47.5 lakh) via an uncapped SAFE with a 20% discount in builders spending four weeks in San Francisco in March 2027.",
     "location": "San Francisco, California",
     "countries": [],
@@ -93,7 +93,7 @@
     "eligibility": "check source",
     "skills": [],
     "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-27"
+    "lastSeen": "2026-12-28"
   },
   {
     "id": "scan-9e2a128eed69",
@@ -131,8 +131,8 @@
     "id": "scan-96ab39a57d33",
     "type": "GRANT",
     "title": "VentureWell E-Team, Spring 2027",
-    "summary": "Teams of two or more students with a faculty advisor, enrolled at a U.S. institution.",
-    "location": "",
+    "summary": "$5,000 non-dilutive in the first stage and a further $20,000 in the second, up to $25,000.",
+    "location": "U.S.",
     "countries": [],
     "organization": "VentureWell",
     "url": "https://os.titleman.ai/lists/students",
@@ -141,7 +141,7 @@
     "eligibility": "Teams of two or more students with a faculty advisor, enrolled at a U.S. institution.",
     "skills": [],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-19"
+    "lastSeen": "2026-12-28"
   },
   {
     "id": "scan-6585aef7bed6",
