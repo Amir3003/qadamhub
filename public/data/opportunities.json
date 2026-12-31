@@ -208,6 +208,22 @@
     "lastSeen": "2026-12-08"
   },
   {
+    "id": "scan-0ad24f430785",
+    "type": "GRANT",
+    "title": "FOUNDER●ORG Fellowship",
+    "summary": "The FOUNDER●ORG Fellowship supports university students, researchers, and recent alumni who are building frontier technologies. Fellows receive $100,000 funding on day one via a SAFE and participate in four months of hands-on venture building from June to September.",
+    "location": "New York and San Francisco",
+    "countries": [],
+    "organization": "FOUNDER●ORG",
+    "url": "https://morrowguide.com/opportunities/founderorg-fellowship-3wlj6n",
+    "deadline": "2027-05-01",
+    "deadlineEvidence": "Applications close on 1 May 2027.",
+    "eligibility": "check source",
+    "skills": [],
+    "firstSeen": "2026-12-31",
+    "lastSeen": "2026-12-31"
+  },
+  {
     "id": "scan-db009b8e8878",
     "type": "GRANT",
     "title": "Technovation Girls",
