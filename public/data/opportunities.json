@@ -32,6 +32,22 @@
     "lastSeen": "2026-12-29"
   },
   {
+    "id": "scan-2679be4a1c78",
+    "type": "HACKATHON",
+    "title": "YAI Singapore Youth AI Hackathon 2026–2027",
+    "summary": "The YAI Singapore Youth AI Hackathon 2026–2027 is an international artificial intelligence competition for students aged 7–24.",
+    "location": "Online / Hybrid",
+    "countries": [],
+    "organization": "Youth and Children Education Society (YCESS)",
+    "url": "https://www.edutu.org/opportunity/af7896d5-3b72-47cb-97a4-0da4d4e65ed6",
+    "deadline": "2027-01-02",
+    "deadlineEvidence": "Registration Deadline 2 January 2027, 23:59 SGT",
+    "eligibility": "Applicants must have been born between 1 January 2002 and 31 December 2020.",
+    "skills": [],
+    "firstSeen": "2026-12-22",
+    "lastSeen": "2027-01-02"
+  },
+  {
     "id": "scan-8f9eaa1e2d94",
     "type": "GRANT",
     "title": "KAUST Fellowship",
@@ -62,22 +78,6 @@
     "skills": [],
     "firstSeen": "2026-12-24",
     "lastSeen": "2026-12-24"
-  },
-  {
-    "id": "scan-2679be4a1c78",
-    "type": "HACKATHON",
-    "title": "YAI Singapore Youth AI Hackathon 2026–2027",
-    "summary": "The YAI Singapore Youth AI Hackathon 2026–2027 is an international artificial intelligence competition for students aged 7–24. Participants can develop innovative AI projects, compete for prizes worth SGD 35,550 and strengthen their creativity, critical thinking and digital skills.",
-    "location": "Online / Hybrid",
-    "countries": [],
-    "organization": "Youth and Children Education Society (YCESS)",
-    "url": "https://www.edutu.org/opportunity/af7896d5-3b72-47cb-97a4-0da4d4e65ed6",
-    "deadline": "2027-01-09",
-    "deadlineEvidence": "Project Submission Deadline 9 January 2027, 23:59 SGT",
-    "eligibility": "Applicants must have been born between 1 January 2002 and 31 December 2020. Students from all countries and nationalities may apply, subject to applicable legal and payment restrictions.",
-    "skills": [],
-    "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-30"
   },
   {
     "id": "scan-3508bd97c5ee",
@@ -209,19 +209,19 @@
   },
   {
     "id": "scan-0ad24f430785",
-    "type": "GRANT",
+    "type": "HACKATHON",
     "title": "FOUNDER●ORG Fellowship",
     "summary": "The FOUNDER●ORG Fellowship supports university students, researchers, and recent alumni who are building frontier technologies. Fellows receive $100,000 funding on day one via a SAFE and participate in four months of hands-on venture building from June to September.",
     "location": "New York and San Francisco",
     "countries": [],
-    "organization": "FOUNDER●ORG",
+    "organization": "FounderOrg",
     "url": "https://morrowguide.com/opportunities/founderorg-fellowship-3wlj6n",
     "deadline": "2027-05-01",
     "deadlineEvidence": "Applications close on 1 May 2027.",
     "eligibility": "check source",
     "skills": [],
     "firstSeen": "2026-12-31",
-    "lastSeen": "2026-12-31"
+    "lastSeen": "2027-01-02"
   },
   {
     "id": "scan-db009b8e8878",
